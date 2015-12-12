@@ -2,9 +2,9 @@
 A cheap and simple way to import new customers, invoices and payments into Quickbooks using billing files of different file types and structures.
 
 ### The Tools:
-1. MSSQL Express
+1. [MSSQL Express](https://www.microsoft.com/en-us/download/details.aspx?id=42299)
 2. IIS
-3. QBSDK
+3. [QBSDK](https://developer.intuit.com/docs/0250_qb/0020_get_set_up/sdk_downloads)
 4. Text editor
 
 ### The Reason for Sharing:
