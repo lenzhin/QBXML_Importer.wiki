@@ -1,5 +1,5 @@
 ### The Challenge:
-A cheap and simple way to import new customers, invoices and payments (or any QBXML) into Quickbooks using billing files of different file types and structures.
+A simple way to import new customers, invoices and payments (or any QBXML) into Quickbooks using billing files of different file types and structures.
 
 ### The Tools:
 1. [QBSDK](https://developer.intuit.com/docs/0250_qb/0020_get_set_up/sdk_downloads)
