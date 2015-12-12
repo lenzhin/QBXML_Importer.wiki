@@ -1,6 +1,8 @@
 Install IIS from Server Manager
 
-![IIS1](https://github.com/lenzhin/QBXML_Importer/blob/master/GitPics/IIS.PNG?raw=true)
+![Roles](https://github.com/lenzhin/QBXML_Importer/blob/master/GitPics/IIS.PNG?raw=true)
+
+![Features](https://github.com/lenzhin/QBXML_Importer/blob/master/GitPics/IIS2.PNG?raw=true)
 
 
 Copy C:\Program Files (x86)\Intuit\IDN\QBSDK13.0\samples\qbdt\c-sharp\qbXML\WCWebService
