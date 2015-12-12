@@ -10,6 +10,10 @@ A cheap and simple way to import new customers, invoices and payments (or any QB
 ### The Reason for Sharing:
 To provide simple instructions to accomplish the challenge!
 
+### The Disclaimer:
+This is a quick and dirty method that is still a work in progress.
+Always backup your Quickbooks file before attempting any imports.
+I am not a programmer, so any help with additional coding is greatly appreciated!
 
 
 
