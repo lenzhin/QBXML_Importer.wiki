@@ -8,7 +8,7 @@ A cheap and simple way to import new customers, invoices and payments into Quick
 4. [Text Editor](http://www.sublimetext.com/)
 
 ### The Reason for Sharing:
-To provide simple instructions to accomplish this!
+To provide simple instructions to accomplish the challenge!
 
 
 
