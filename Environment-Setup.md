@@ -1,4 +1,3 @@
-### Environment Setup:
 This assumes that you already have a MS Server set up with Quickbooks on it.
 
 To get started quickly, install on your Quickbooks server:
