@@ -1,5 +1,5 @@
 ### The Challenge:
-A cheap and simple way to import new customers, invoices and payments into Quickbooks using billing files of different file types and structures.
+A cheap and simple way to import new customers, invoices and payments (or anything for that matter) into Quickbooks using billing files of different file types and structures.
 
 ### The Tools:
 1. [MSSQL Express](https://www.microsoft.com/en-us/download/details.aspx?id=42299)
