@@ -1,5 +1,5 @@
 ### The Challenge:
-A simple way to import new customers, invoices and payments (or any QBXML) into Quickbooks using billing files of different file types and structures.
+A simple way to import data into Quickbooks using spreadsheets or .csv files.
 
 ### The Tools:
 1. [QBSDK](https://developer.intuit.com/docs/0250_qb/0020_get_set_up/sdk_downloads)
@@ -9,13 +9,8 @@ A simple way to import new customers, invoices and payments (or any QBXML) into 
 5. Optional [Text Editor](http://www.sublimetext.com/)
 
 ### The Reason for Sharing:
-To provide simple instructions to accomplish the challenge!
+Didn't see anything else out there like this.
 
 ### The Disclaimer:
 This is a quick and dirty method that is still a work in progress.
 Always backup your Quickbooks file before attempting any imports.
-I am not a programmer, so any help with additional coding is greatly appreciated!
-
-
-
-
